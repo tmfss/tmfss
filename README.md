@@ -15,8 +15,6 @@ Currently, my research revolves around:
 - 📝 **[CleanTeX-ABNT](https://github.com/tmfss/CleanTeX-ABNT)**: Modular LuaLaTeX thesis engine configured via TOML files for ABNT and international standards.
 - 🧠 **[quant-linguistics-nlp](https://github.com/tmfss/quant-linguistics-nlp)**: Python NLP and complex networks pipeline (`spaCy`, `pysentimiento`, `mle_fit`) for quantitative linguistics, word-adjacency graphs, and sentiment analysis.
 
-- 📝 **[CleanTeX-ABNT](https://github.com/tmfss/CleanTeX-ABNT)** — 
-
 ### 🌟 About me
 Beyond the code and physics:
 - ⛪ **Church Ministry:** Like James Clerk Maxwell, I am a Presbyterian and an aspiring pastor in my city. I dedicate much of my time to rural congregations, senior ministries, and regional evangelism.
